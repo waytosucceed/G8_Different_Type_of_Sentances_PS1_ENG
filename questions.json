@@ -1,0 +1,272 @@
+{
+  "heading": "G8_Different Types of Sentences (MCQs)",
+  "topics": [
+    {
+      "heading": "Different Types of Sentences",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "What type of sentence is this?<br>\"The fresh breeze carried the scent of flowers.\""
+    ],
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Interrogative" },
+      { "text": "Imperative" },
+      { "text": "Exclamatory" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Pick the interrogative sentence from the options below:"
+    ],
+    "options": [
+      { "text": "The river is beautiful!" },
+      { "text": "Are you coming with us?" },
+      { "text": "The boat is small." },
+      { "text": "Oh! Look at that!" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Pick the imperative sentence from the options below:"
+    ],
+    "options": [
+      { "text": "What a beautiful sight!" },
+      { "text": "Do not enter the room." },
+      { "text": "The river is flowing fast." },
+      { "text": "Is it safe?" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "What type of sentence is this?<br>\"Wow, the river is so beautiful!\""
+    ],
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Interrogative" },
+      { "text": "Imperative" },
+      { "text": "Exclamatory" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Pick the declarative sentence from the options below:"
+    ],
+    "options": [
+      { "text": "How exciting this is!" },
+      { "text": "What is your name?" },
+      { "text": "Mole felt happy and relaxed." },
+      { "text": "Close the window." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Which sentence is interrogative?"
+    ],
+    "options": [
+      { "text": "She exclaimed with joy!" },
+      { "text": "He walked to the river." },
+      { "text": "Can you help me with this?" },
+      { "text": "Watch out for the tree!" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Why is this a declarative sentence?<br>\"Mole had been working hard all morning.\""
+    ],
+    "options": [
+      { "text": "It asks a question." },
+      { "text": "It gives a command." },
+      { "text": "It states a fact." },
+      { "text": "It expresses strong emotion." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "What makes this sentence interrogative?<br>\"Have you ever read 'The Wind in the Willows'?\""
+    ],
+    "options": [
+      { "text": "It ends with a period." },
+      { "text": "It expresses a command." },
+      { "text": "It asks a question." },
+      { "text": "It shows strong emotion." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Why is this an imperative sentence?<br>\"Please close the door.\""
+    ],
+    "options": [
+      { "text": "It asks a question." },
+      { "text": "It gives a command or request." },
+      { "text": "It expresses strong emotion." },
+      { "text": "It provides information." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Why is this an exclamatory sentence?<br>\"Oh no, I forgot my book!\""
+    ],
+    "options": [
+      { "text": "It asks a question." },
+      { "text": "It gives a command." },
+      { "text": "It expresses strong emotion." },
+      { "text": "It states a fact." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Which sentence is declarative?"
+    ],
+    "options": [
+      { "text": "Can you help me with this task?" },
+      { "text": "Please open the door." },
+      { "text": "She enjoys reading books." },
+      { "text": "Wow, what a beautiful painting!" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Pick the interrogative sentence from the options below:"
+    ],
+    "options": [
+      { "text": "Is the sky always this clear?" },
+      { "text": "Close the window." },
+      { "text": "The flowers are blooming." },
+      { "text": "Oh! Look at the stars!" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "What type of sentence is this?<br>\"Be quiet during the movie.\""
+    ],
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Interrogative" },
+      { "text": "Imperative" },
+      { "text": "Exclamatory" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Why is this an exclamatory sentence?<br>\"Hurray! We won the game!\""
+    ],
+    "options": [
+      { "text": "It asks a question." },
+      { "text": "It gives a command." },
+      { "text": "It expresses strong emotion." },
+      { "text": "It provides information." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Which of the following sentences is imperative?"
+    ],
+    "options": [
+      { "text": "What time is it?" },
+      { "text": "Bring me the book, please." },
+      { "text": "She walked to the park." },
+      { "text": "How beautiful the garden is!" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Identify the type of sentence:<br>\"Are you going to the party?\""
+    ],
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Interrogative" },
+      { "text": "Imperative" },
+      { "text": "Exclamatory" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Why is this an interrogative sentence?<br>\"Did you finish your project?\""
+    ],
+    "options": [
+      { "text": "It gives a command." },
+      { "text": "It states a fact." },
+      { "text": "It expresses strong emotion." },
+      { "text": "It asks a question." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Which sentence is imperative?"
+    ],
+    "options": [
+      { "text": "She is writing a letter." },
+      { "text": "Can you help me with my homework?" },
+      { "text": "Please take out the trash." },
+      { "text": "Oh no, I forgot my keys!" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Pick the exclamatory sentence from the options below:"
+    ],
+    "options": [
+      { "text": "He is reading a book." },
+      { "text": "What an amazing performance!" },
+      { "text": "She asked for directions." },
+      { "text": "Could you pass the salt?" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "What makes this sentence declarative?<br>\"The cat is sleeping on the couch.\""
+    ],
+    "options": [
+      { "text": "It asks a question." },
+      { "text": "It gives a command." },
+      { "text": "It provides information." },
+      { "text": "It expresses strong emotion." }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
